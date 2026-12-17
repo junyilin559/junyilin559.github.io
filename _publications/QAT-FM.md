@@ -9,4 +9,5 @@ status: "ICLR"
 teaser: "/images/pubs/QAT-FM.jpg"
 titleurl: "https://arxiv.org/abs/2609.03443"
 paperurl: "https://arxiv.org/pdf/2609.03443"
+arxivurl: "https://arxiv.org/abs/2609.03443"
 ---
