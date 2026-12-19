@@ -1,0 +1,17 @@
+{% assign recent_news_limit = 5 %}
+<ul class="recent-news">
+  {% for item in site.data.news limit: recent_news_limit %}
+    <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+  {% endfor %}
+</ul>
+
+{% if site.data.news.size > recent_news_limit %}
+  <details class="news-archive">
+    <summary>Older news</summary>
+    <ul>
+      {% for item in site.data.news offset: recent_news_limit %}
+        <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+      {% endfor %}
+    </ul>
+  </details>
+{% endif %}
